@@ -1,79 +1,92 @@
 <div align="center">
 
-# ⛏️ Carlos Marley
+# Olá, eu sou Carlos Marley! 👋
 
-### `> WORLD: IDEIAS EM CONSTRUÇÃO_`
+### Desenvolvedor em formação | Engenharia de Software
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&amp;size=12&amp;duration=2800&amp;pause=1000&amp;color=88CC66&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=45&amp;lines=OL%C3%81%2C+EU+SOU+O+CARLOS!;UM+BLOCO+DE+CADA+VEZ.;DESENVOLVENDO+NOVAS+IDEIAS." alt="Olá, eu sou Carlos. Um bloco de cada vez." />
+Transformando ideias em soluções através da tecnologia.
 
-<br />
-
-<img src="https://img.shields.io/badge/MODO-SOBREVIVÊNCIA-4F8D45?style=flat-square&amp;labelColor=202D22" alt="Modo sobrevivência" />
-<img src="https://img.shields.io/badge/CLASSE-DESENVOLVEDOR-B58352?style=flat-square&amp;labelColor=302820" alt="Classe desenvolvedor" />
-<img src="https://img.shields.io/badge/STATUS-CRIANDO-69A757?style=flat-square&amp;labelColor=202D22" alt="Status criando" />
+<a href="https://github.com/carlosmarleynx7">
+<img src="https://img.shields.io/badge/GitHub-carlosmarleynx7-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.instagram.com/carrlosnx7/">
+<img src="https://img.shields.io/badge/Instagram-@carrlosnx7-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-## 🌿 Sobre mim
+## 👨‍💻 Sobre mim
 
-Sou **Carlos Marley**, estudante de **Engenharia de Software**. Gosto de criar aplicações úteis e transformar ideias em projetos de verdade. Tenho interesse em desenvolvimento web, automação e soluções para educação.
+Sou estudante de Engenharia de Software no iCEV, apaixonado por tecnologia e desenvolvimento de aplicações.
 
-> **Minha forma de construir:** entender o problema → criar uma versão → testar → melhorar.
+Gosto de transformar ideias em projetos reais, buscando criar soluções que facilitem o dia a dia das pessoas.
 
-## 🧱 Blocos que uso
+Tenho interesse em desenvolvimento web, automação, inteligência artificial e tecnologia aplicada à educação.
+
+```javascript
+const carlos = {
+    formação: "Engenharia de Software",
+    localização: "Teresina - PI, Brasil",
+    foco: "Desenvolvimento Web",
+    objetivo: "Evoluir um commit de cada vez",
+    status: "Sempre aprendendo 🚀"
+};
+```
+
+## 🚀 Tecnologias e ferramentas
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,java&amp;theme=dark" alt="HTML, CSS, JavaScript, Python e Java" />
+### Linguagens
 
-<br />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,java,c&theme=dark" />
 
-`HTML` · `CSS` · `JavaScript` · `Python` · `Java`
+### Ferramentas e tecnologias
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,firebase,netlify&theme=dark" />
 
 </div>
 
-## 🛠️ Minha bancada
+## 📂 Projetos em destaque
 
-`VS Code` · `Git` · `GitHub` · `Figma`
+| Projeto | Descrição |
+|---|---|
+| 💻 [LabControlPI](https://labcontrolpi.com.br/) | Sistema de gestão para laboratórios de informática. |
 
-## 🗺️ Mundos em construção
+## 📊 Estatísticas do GitHub
 
-**🖥️ LabControlPI**  
-Sistema de gestão para laboratórios de informática.  
-[Explorar projeto →](https://labcontrolpi.com.br/)
-
-<sub>Os links acima procuram os projetos nos meus repositórios. Substituirei por links diretos quando estiverem públicos.</sub>
-
-## 📜 Missões atuais
-
-- [ ] Evoluir em JavaScript, Python e Java
-- [ ] Criar interfaces claras e acessíveis
-- [ ] Documentar e publicar meus projetos
-- [ ] Aprender com cada nova versão
-
-<details>
-<summary><b>📊 Abrir estatísticas do jogador</b></summary>
-<br />
 <div align="center">
-<img width="420" src="https://streak-stats.demolab.com?user=carlosmarleynx7&amp;theme=dark&amp;hide_border=true&amp;background=172219&amp;ring=88CC66&amp;fire=D2A467&amp;currStreakLabel=88CC66" alt="Sequência de contribuições" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=carlosmarleynx7&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" />
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=carlosmarleynx7&theme=tokyonight&hide_border=true&locale=pt_BR" />
+
 <br />
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=carlosmarleynx7&amp;bg_color=172219&amp;color=DCE9D8&amp;line=88CC66&amp;point=D2A467&amp;area=true&amp;hide_border=true" alt="Gráfico de atividade do GitHub" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=carlosmarleynx7&theme=tokyo-night&hide_border=true&area=true" />
+
 </div>
-</details>
+
+## 🎯 Objetivos atuais
+
+- Aprofundar meus conhecimentos em programação.
+- Desenvolver aplicações cada vez mais completas.
+- Aprender sobre inteligência artificial.
+- Criar soluções tecnológicas para a educação.
+- Evoluir como desenvolvedor e profissional.
+
+## 📫 Vamos conversar?
+
+- 📷 Instagram: [@carrlosnx7](https://www.instagram.com/carrlosnx7/)
+- 💻 GitHub: [carlosmarleynx7](https://github.com/carlosmarleynx7)
 
 ---
 
 <div align="center">
 
-### 📬 Vamos conversar?
+**“Grandes projetos começam com uma simples ideia.”**
 
-<a href="https://github.com/carlosmarleynx7"><img src="https://img.shields.io/badge/GitHub-carlosmarleynx7-4F8D45?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=202D22" alt="Meu GitHub" /></a>
-<a href="https://www.instagram.com/carrlosnx7/"><img src="https://img.shields.io/badge/Instagram-@carrlosnx7-C45E8B?style=for-the-badge&amp;logo=instagram&amp;logoColor=white&amp;labelColor=30232D" alt="Meu Instagram" /></a>
-
-<br /><br />
-
-`[ WORLD SAVED ✓ ]`  ·  Obrigado pela visita!
+Desenvolvido por Carlos Marley 💙
 
 </div>
